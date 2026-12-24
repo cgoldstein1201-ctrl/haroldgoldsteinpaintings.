@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harold Goldstein Paintings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:20px;background:#6d95dd;color:#1b1d24;font-family:Lora,Georgia,serif}
+/* The card narrows on short screens so the painting and message fit together. */
+.card{width:100%;max-width:clamp(320px,72vh,640px);background:#fff;padding:clamp(12px,2.4vw,20px);border-radius:4px;box-shadow:0 24px 50px -18px rgba(20,30,60,.5)}
+img{display:block;width:100%;height:auto}
+.message{padding:clamp(20px,4vw,30px) clamp(6px,2vw,20px) clamp(12px,2.4vw,18px);text-align:center;font-size:clamp(18px,2.4vw,21px);line-height:1.55}
+p{margin:0;text-wrap:pretty}
+p+p{margin-top:.7em}
+</style>
+</head>
+<body>
+<main class="card">
+<img src="hero.jpg" width="1128" height="990" alt="Harold Goldstein's painting of red, orange and crimson mountains under a blue sky, with a grey road winding between them">
+<div class="message">
+<p>Hi Dad, I bought this website for you so we can create a place to remember your dad’s paintings.</p>
+<p>I love you. Merry Christmas!</p>
+</div>
+</main>
+</body>
+</html>
